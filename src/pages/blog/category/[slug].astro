@@ -1,0 +1,45 @@
+---
+// All articles in one category, with the category's own SEO title and description from the admin.
+import SiteLayout from "../../../layouts/SiteLayout.astro";
+import BlogCard from "../../../components/BlogCard.astro";
+import CtaBand from "../../../components/CtaBand.astro";
+import { blogData } from "../../../lib/blog";
+import { loadCms } from "../../../lib/cms";
+import { seoDefaults } from "../../../lib/site";
+
+// Only used by the static client-preview build; the live site renders these on request.
+export async function getStaticPaths() {
+  await loadCms();
+  return blogData().categories.map((c) => ({ params: { slug: c.slug } }));
+}
+
+const { posts, categories } = blogData();
+const category = categories.find((c) => c.slug === Astro.params.slug);
+if (!category) return Astro.rewrite("/404");
+const inCategory = posts.filter((p) => p.categorySlug === category.slug);
+const suffix = seoDefaults().titleSuffix ?? " | Menan Makeovers";
+---
+<SiteLayout
+  title={category.seoTitle || `${category.name}${suffix}`}
+  description={category.seoDescription || category.description || `Articles about ${category.name.toLowerCase()} from Menan Makeovers, Pondicherry.`}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">The Menan Makeovers journal</span>
+      <h1>{category.name}</h1>
+      {category.description && <p class="lede">{category.description}</p>}
+      <nav class="blog-chips" aria-label="Categories">
+        <a href="/blog">All articles</a>
+        {categories.map((c) => <a href={`/blog/category/${c.slug}`} aria-current={c.slug === category.slug ? "page" : undefined}>{c.name}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(16px,3vw,32px)">
+    <div class="wrap">
+      <div class="post-grid">{inCategory.map((post) => <BlogCard post={post} />)}</div>
+    </div>
+  </section>
+
+  <CtaBand />
+</SiteLayout>

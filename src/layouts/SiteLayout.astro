@@ -1,23 +1,39 @@
 ---
 import "../styles/global.css";
 import Icon from "../components/Icon.astro";
-import { site, content, image, imageUrl, whatsappUrl, absoluteUrl } from "../lib/site";
+import { site, content, image, imageUrl, whatsappUrl, absoluteUrl, page, pageSeo, seoDefaults, blog } from "../lib/site";
 
 interface Props {
   title: string;
   description: string;
-  /** Social share image (an image key from site.json). */
+  /** Social share image (an image key from site.json, or a photo uploaded in the admin). */
   ogImage?: string;
+  /** This page's key in the admin's Website SEO (home, packages, portfolio, about, contact, book-online, blog). */
+  seoKey?: string;
+  /** Open Graph type: "website" or "article". */
+  ogType?: string;
+  /** Canonical URL when it isn't this page's own address (set per article in the admin). */
+  canonicalUrl?: string;
   noindex?: boolean;
   /** Extra schema.org nodes for this page, added to its JSON-LD graph. */
   schema?: Record<string, unknown>[];
 }
 
-const { title, description, ogImage = "02357", noindex = false, schema = [] } = Astro.props;
+const { title: ownTitle, description: ownDescription, ogImage: ownOgImage = "02357", seoKey, ogType = "website", canonicalUrl, noindex = false, schema = [] } = Astro.props;
+// The admin's Website SEO for this page wins over the page's own title, description and image.
+const seo = seoKey ? pageSeo(seoKey) : null;
+const defaults = seoDefaults();
+const title = seo?.title || ownTitle;
+const description = seo?.description || ownDescription || defaults.defaultDescription || "";
+const ogImage = seo?.ogImage || ownOgImage;
 // Preview builds (PUBLIC_PREVIEW=1) stay out of search results until the site goes live.
-const hideFromSearch = noindex || import.meta.env.PUBLIC_PREVIEW === "1";
+const hideFromSearch = noindex || Boolean(seo?.noindex) || import.meta.env.PUBLIC_PREVIEW === "1";
+const gaId = /^G-[A-Z0-9]{4,20}$/.test(defaults.googleAnalyticsId ?? "") ? defaults.googleAnalyticsId : "";
+const googleVerification = (defaults.googleVerification ?? "").trim();
+const footer = page("footer");
+const hasBlog = blog().posts.length > 0;
 const path = Astro.url.pathname;
-const canonical = absoluteUrl(path);
+const canonical = canonicalUrl || absoluteUrl(path);
 // Link previews use the 1.91:1 frame social apps show; the top crop keeps the bride's face in it.
 const shareImage = imageUrl(ogImage, 1200, 630, "fill", "t");
 
@@ -27,6 +43,7 @@ const nav = [
   { label: "Portfolio", href: "/portfolio" },
   { label: "About", href: "/about" },
   { label: "Reviews", href: "/#reviews" },
+  ...(hasBlog ? [{ label: "Blog", href: "/blog" }] : []),
   { label: "Contact", href: "/contact" },
 ];
 const isCurrent = (href: string) => {
@@ -47,6 +64,7 @@ const crumbNames: Record<string, string> = {
   "/about": "About",
   "/contact": "Contact",
   "/book-online": "Book online",
+  "/blog": "Blog",
   "/english-terms-conditions": "Terms & conditions",
   "/english-privacy-policy": "Privacy policy",
   "/english-refund-policy": "Refund policy",
@@ -128,7 +146,7 @@ const jsonLd = {
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={hideFromSearch ? "noindex, nofollow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="theme-color" content="#5a1a2b" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -150,7 +168,10 @@ const jsonLd = {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://static.wixstatic.com" />
+    {googleVerification && <meta name="google-site-verification" content={googleVerification} />}
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {gaId && <script async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>}
+    {gaId && <script is:inline define:vars={{ gaId }}>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag("js", new Date()); gtag("config", gaId);</script>}
     <script is:inline>
       // Hide the reveal blocks from the first paint when motion is welcome; the module script below
       // reveals them. If it has not run within 3s, show everything as it is.
@@ -187,31 +208,34 @@ const jsonLd = {
       <div class="wrap footer-grid">
         <div>
           <a class="wordmark" href="/"><img src="/logo-menan-makeovers-dark.webp" width="520" height="204" alt={site.name} loading="lazy" /></a>
-          <p style="margin-top:18px;max-width:34ch">Bridal makeup, hair, saree draping, mehandi and rental jewellery in Pondicherry.</p>
+          <p style="margin-top:18px;max-width:34ch">{footer.about.text}</p>
         </div>
         <div>
-          <h2>Visit</h2>
+          <h2>{footer.columns.visitTitle}</h2>
           <address>
             {site.address.street}<br />{site.address.locality}, {site.address.region} {site.address.postalCode}
           </address>
           <p style="margin-top:14px"><a class="map-btn" href={site.mapsUrl} target="_blank" rel="noopener"><Icon name="map-pin" />Get directions</a></p>
         </div>
         <div>
-          <h2>Contact</h2>
+          <h2>{footer.columns.contactTitle}</h2>
           <ul>
             <li><a href={`tel:${site.phoneE164}`}>{site.phoneDisplay}</a></li>
             <li><a class="footer-social" href={whatsappUrl()} target="_blank" rel="noopener"><Icon name="whatsapp" />WhatsApp</a></li>
             <li><a class="footer-social" href={site.instagramUrl} target="_blank" rel="noopener me"><Icon name="instagram" />Instagram</a></li>
+            {site.youtubeUrl && <li><a href={site.youtubeUrl} target="_blank" rel="noopener me">YouTube</a></li>}
+            {site.facebookUrl && <li><a href={site.facebookUrl} target="_blank" rel="noopener me">Facebook</a></li>}
             <li><a href="/contact">Enquiry form</a></li>
           </ul>
         </div>
         <div>
-          <h2>Explore</h2>
+          <h2>{footer.columns.exploreTitle}</h2>
           <ul>
             <li><a href="/services">Packages &amp; services</a></li>
             <li><a href="/portfolio">Portfolio</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/book-online">Book online</a></li>
+            {hasBlog && <li><a href="/blog">Blog</a></li>}
           </ul>
         </div>
       </div>

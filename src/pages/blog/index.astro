@@ -1,0 +1,53 @@
+---
+// The blog home: the newest article large, then the rest. Articles are written in the admin.
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import BlogCard from "../../components/BlogCard.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { blogData } from "../../lib/blog";
+
+const { posts, categories } = blogData();
+const [latest, ...rest] = posts;
+---
+<SiteLayout
+  title="Bridal Makeup Blog: Tips, Looks & Wedding Guides | Menan Makeovers"
+  description="Bridal makeup tips, wedding looks, saree draping and hairstyle guides from the Menan Makeovers studio in Pondicherry."
+  seoKey="blog"
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">The Menan Makeovers journal</span>
+      <h1>Bridal beauty notes</h1>
+      <p class="lede">Makeup tips, bridal looks and wedding-day guides from our studio in Pondicherry.</p>
+      {categories.length > 0 && (
+        <nav class="blog-chips" aria-label="Categories">
+          <a href="/blog" aria-current="page">All articles</a>
+          {categories.map((c) => <a href={`/blog/category/${c.slug}`}>{c.name}</a>)}
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(16px,3vw,32px)">
+    <div class="wrap">
+      {latest ? (
+        <>
+          <h2 class="sr-only">Latest article</h2>
+          <BlogCard post={latest} featured />
+          {rest.length > 0 && (
+            <>
+              <h2 class="blog-more-title">More articles</h2>
+              <div class="post-grid">{rest.map((post) => <BlogCard post={post} />)}</div>
+            </>
+          )}
+        </>
+      ) : (
+        <div class="blog-empty">
+          <h2>Articles are on their way</h2>
+          <p>Our first bridal beauty notes will appear here soon. Meanwhile, see real looks in our <a href="/portfolio">portfolio</a>.</p>
+        </div>
+      )}
+    </div>
+  </section>
+
+  <CtaBand />
+</SiteLayout>

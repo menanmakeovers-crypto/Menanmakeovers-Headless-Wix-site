@@ -1,0 +1,831 @@
+{
+  "home": {
+    "hero": {
+      "eyebrow": "Bridal makeup artist in Pondicherry",
+      "title": "Flawless from muhurtham to reception",
+      "titleHighlight": "muhurtham",
+      "text": "Book HD and airbrush bridal makeup, hairstyling, saree draping, mehandi and rental jewellery, all under one roof with the Menan Makeovers team.",
+      "primaryButton": "Share your event details",
+      "secondaryButton": "View packages",
+      "teamButton": "Meet our team",
+      "badgeNumber": "100+",
+      "badgeLabel": "Brides",
+      "photos": [
+        {
+          "image": "wix:02357"
+        },
+        {
+          "image": "wix:80cdb"
+        }
+      ]
+    },
+    "trust": {
+      "items": [
+        {
+          "value": "4+ years",
+          "label": "in bridal makeup"
+        },
+        {
+          "value": "HD & Airbrush",
+          "label": "long-lasting finishes"
+        },
+        {
+          "value": "Trial makeup",
+          "label": "see your look before the day"
+        }
+      ],
+      "studioTitle": "One studio"
+    },
+    "packages": {
+      "eyebrow": "5 bridal packages · makeup, hair & draping included",
+      "title": "Five finishes, one standard of care",
+      "text": "From simple and elegant to full airbrush. Every bridal package includes makeup, hairstyling and saree draping.",
+      "compareLink": "Compare all packages"
+    },
+    "services": {
+      "eyebrow": "8 services under one roof in Oulgaret",
+      "title": "Everything for the big day",
+      "text": "No running between vendors. Your makeup, hair, saree, jewellery, flowers, mehandi and nails are planned together, so every function looks complete.",
+      "items": [
+        {
+          "slug": "makeup-hair",
+          "name": "Bridal makeup & hair",
+          "text": "HD and airbrush finishes with a hairstyle designed around your look.",
+          "image": "wix:ec90d"
+        },
+        {
+          "slug": "pre-pleated-sarees",
+          "name": "Pre-pleated sarees",
+          "text": "Pleated and box-folded in advance, so draping on the day is quick and neat.",
+          "image": "wix:d1e0f"
+        },
+        {
+          "slug": "rental-jewellery",
+          "name": "Rental jewellery",
+          "text": "Bridal jewellery sets to rent for each function, so there is no need to buy.",
+          "image": "wix:99212"
+        },
+        {
+          "slug": "flower-venis",
+          "name": "Fresh flower venis",
+          "text": "Fresh flower venis made for your hairstyle and outfit.",
+          "image": "wix:bb95d"
+        },
+        {
+          "slug": "mehandi",
+          "name": "Bridal mehandi",
+          "text": "Detailed bridal mehandi for hands and feet.",
+          "image": "wix:d58b4"
+        },
+        {
+          "slug": "nail-art",
+          "name": "Nail art",
+          "text": "Nail extensions and gel nail art to match your bridal look.",
+          "image": "wix:a0175"
+        },
+        {
+          "slug": "bridal-blouses",
+          "name": "Bridal blouses",
+          "text": "Trendy bridal blouse designs to complete your saree.",
+          "image": "wix:013e3"
+        },
+        {
+          "slug": "salon",
+          "name": "Salon services",
+          "text": "Salon care at the studio for you and your family.",
+          "image": "wix:a5b94"
+        }
+      ]
+    },
+    "portfolio": {
+      "eyebrow": "Our own work · no stock photos",
+      "title": "Real Brides, Real Moments",
+      "text": "Every look here is our work for brides from Pondicherry and across Tamil Nadu.",
+      "button": "See the full portfolio",
+      "photos": [
+        {
+          "image": "wix:2c5f3"
+        },
+        {
+          "image": "wix:9d55d"
+        },
+        {
+          "image": "wix:1125e"
+        },
+        {
+          "image": "wix:ea56d"
+        },
+        {
+          "image": "wix:273b5"
+        },
+        {
+          "image": "wix:a71b5"
+        },
+        {
+          "image": "wix:12e17"
+        },
+        {
+          "image": "wix:94e00"
+        },
+        {
+          "image": "wix:47b44"
+        },
+        {
+          "image": "wix:69581"
+        },
+        {
+          "image": "wix:9c52d"
+        },
+        {
+          "image": "wix:2e22e"
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "What our brides mention most",
+      "title": "Relaxed, confident, completely stress-free",
+      "items": [
+        {
+          "title": "On time, every time",
+          "text": "Our brides say it in their reviews: the team arrives on time and keeps the morning calm."
+        },
+        {
+          "title": "Your tone, your event",
+          "text": "Each look is built for your skin tone and the occasion, from a soft muhurtham look to evening reception glam."
+        },
+        {
+          "title": "Hygiene first",
+          "text": "Professionalism, hygiene and certified services are the pillars of our studio."
+        }
+      ],
+      "photos": [
+        {
+          "image": "wix:ec90d"
+        },
+        {
+          "image": "wix:56038"
+        }
+      ]
+    },
+    "reviews": {
+      "title": "In our brides’ words",
+      "rating": "4.8",
+      "ratingText": "on Google from over 100 reviews",
+      "items": [
+        {
+          "name": "Gayathri Diwakar",
+          "occasion": "Engagement, wedding, reception and more",
+          "pull": "My engagement, muhurtham and reception looks were all beyond my expectations.",
+          "full": "My journey with Menan Makeovers started with my engagement, my first makeover. Aishu sis made me look so beautiful and the makeup was flawless; even my husband was surprised to see this version of me. From that day onwards she has done my makeover for every occasion: my marriage, reception, baby shower, pre-wedding shoot, maternity shoot and even my son's first birthday. She gave a natural and elegant look on all occasions; the engagement, muhurtham and reception looks were beyond my expectations. Her team made me so comfortable, they were always on time, and I strongly recommend her to everyone."
+        },
+        {
+          "name": "Vino Dhini",
+          "occasion": "Wedding and reception",
+          "pull": "The base felt incredibly lightweight but easily survived the long rituals and heavy garlands without creasing.",
+          "full": "Absolutely phenomenal experience with my wedding and reception makeup! For the morning ceremony, she gave me a classic, flawless traditional South Indian bridal look that perfectly complemented my red silk saree and temple jewellery. The base felt incredibly lightweight but easily survived the long rituals and heavy garlands without creasing. For the evening reception, she completely transformed my vibe into a stunning modern glam look to go with my champagne lehenga. The switch from the traditional braid to a chic soft updo was seamless, and the makeup was incredibly radiant under the bright stage spotlights. She is incredibly professional, highly punctual, listens to exactly what you want, and makes sure your saree draping and jewellery are completely secure. If you want a stress-free, versatile bridal makeup artist who can master both classic and modern looks, look no further. Highly, highly recommended!"
+        },
+        {
+          "name": "Dr. Sandhiya P",
+          "occasion": "Baby shower",
+          "pull": "Subtle, elegant and natural. Exactly how I wanted it.",
+          "full": "I chose Menan Makeovers for my baby shower makeup and I am extremely happy with the result. The look was subtle, elegant and natural, exactly how I wanted it. The base makeup was flawless, comfortable and long lasting. Highly recommended for brides and moms-to-be. Thank you for making my day special."
+        },
+        {
+          "name": "Medini R",
+          "occasion": "Wedding, reception, groom and bridesmaids",
+          "pull": "They handled five people at once, from hairstyling and makeup to saree draping, with flawless coordination.",
+          "full": "I booked my wedding makeover with Menan Makeovers for both my reception and wedding, and it was truly a wonderful experience! From start to finish, everything was handled professionally and with such a friendly attitude. The entire team was full of smiling faces, which really helped ease the nerves on such big days. Not only was my bridal makeover done to perfection, but the groom's makeover and the bridesmaids' styling were also handled with complete satisfaction. One major highlight is their punctuality and time management. They handled five people at once, from hairstyling and makeup to saree draping, and everything was done top to bottom with flawless coordination. Thank you so much to the entire team!"
+        },
+        {
+          "name": "Sushmidha K",
+          "occasion": "Pre-wedding shoot",
+          "pull": "Whatever reference or preference I shared, they executed it perfectly.",
+          "full": "Menan Makeovers, Pondicherry, is a wonderful makeup team. I chose them for my pre-wedding shoot and I'm extremely happy with the results. The look was very subtle and elegant, exactly how I wanted it. Whatever reference or preference I shared, they executed it perfectly. The base makeup was flawless, felt super comfortable and looked amazing on me. They patiently listened to every small request and delivered exactly what I envisioned. Honestly, this felt like the best version of me. I truly appreciate their patience, professionalism and punctuality; everything was done on time without any rush. On top of that, their pricing is very affordable for the quality they provide. I would highly recommend Menan Makeovers to all brides-to-be: trust them and let them work their magic!"
+        },
+        {
+          "name": "Amala C",
+          "occasion": "Engagement and wedding",
+          "pull": "One of the finest makeup artists in Pondy. Both makeup and hairdo were picture perfect.",
+          "full": "One of the finest makeup artists in Pondy. I booked them for my engagement and wedding as well. Both makeup and hairdo were picture perfect. I had asked for a soft, subtle glam for my wedding and they brought it out exactly. Great work!"
+        },
+        {
+          "name": "Jaya Vani",
+          "occasion": "Wedding and reception",
+          "pull": "My makeup lasted from 4:30 am until 6 pm, and I received so many compliments.",
+          "full": "I would like to extend my heartfelt thanks for your exceptional service in getting me ready for both my reception and wedding. Despite the limited time, you accommodated all my requests and made sure every detail of the look changeover was exactly how I envisioned it. Your saree draping was so comfortable that I didn't even feel like I was wearing one. I am especially grateful for your dedication during the reception makeover, getting me ready beautifully in just one hour with such calmness and patience. Overall, I am extremely happy with your service. My makeup lasted from 4:30 am until 6 pm, and I received so many compliments from friends and family. Thank you once again for your excellent work and professionalism."
+        },
+        {
+          "name": "Parveen",
+          "occasion": "Nikkah",
+          "pull": "Loved my look, and it exactly matched what I asked for.",
+          "full": "I had a really wonderful experience with my Nikkah makeover. They were really patient and on time. Loved my look, and it exactly matched what I asked for. Thanks a lot for the service and the experience. I would definitely recommend this place."
+        },
+        {
+          "name": "S. Leka Lakshmi Priya",
+          "occasion": "First professional makeup",
+          "pull": "I was a little nervous, but Menan Makeovers made me feel so comfortable and beautiful.",
+          "full": "I absolutely loved their work! The hairdo was just perfect and exactly what I wanted. This was my first time getting professional makeup done, so I was a little nervous and scared, but Menan Makeovers truly made my day and made me feel so comfortable and beautiful. The makeup was flawless, elegant and long-lasting throughout the event. I received so many compliments, and I couldn't have been happier with the final look. Thank you so much for making my special day even more beautiful and memorable! I highly recommend your work!"
+        },
+        {
+          "name": "Swetha S",
+          "occasion": "Sister's engagement",
+          "pull": "The drape, hairdo, everything was perfect and on time.",
+          "full": "Menan Makeovers did my sister's engagement, and now we have booked them for her wedding too. We are extremely satisfied with the professionalism they showed throughout. The look we expected was delivered. The drape, hairdo, everything was perfect and on time. They were very friendly and genuine, and made us feel so comfortable. Thank you so much! Looking forward to my sister's big day with Menan Makeovers too."
+        }
+      ]
+    },
+    "women": {
+      "titleLine1": "Women who",
+      "titleLine2": "lift women",
+      "text": "Menan Makeovers is a team of women, built by women. What began in a small room at home has grown into a studio where women learn a craft, gain confidence and build careers of their own. Every artist here believes in lifting the women around her, starting with the bride in her chair, so that every woman we style feels strong, confident and celebrated on her day.",
+      "signature": "The Menan Makeovers team",
+      "link": "Read our story"
+    },
+    "steps": {
+      "title": "Three steps to your wedding look",
+      "items": [
+        {
+          "title": "Send your date",
+          "text": "Message us on WhatsApp or fill in the enquiry form with your wedding date and functions."
+        },
+        {
+          "title": "Choose your look",
+          "text": "Pick a package for each function. Book a trial makeup if you would like to see it first."
+        },
+        {
+          "title": "Block your date",
+          "text": "Confirm with an advance, and we will plan the timings for every function with you."
+        }
+      ]
+    }
+  },
+  "packages": {
+    "hero": {
+      "eyebrow": "Packages & services · Pondicherry",
+      "title": "Bridal, groom and bridesmaid packages",
+      "text": "Compare what each package includes, then ask for the price on WhatsApp with your date. Every bridal package includes makeup, hairstyling and saree draping.",
+      "primaryButton": "Get prices on WhatsApp",
+      "secondaryButton": "Groom & bridesmaids"
+    },
+    "bridal": {
+      "eyebrow": "For the bride · 5 finishes",
+      "title": "Bridal packages",
+      "priceButton": "Ask for the price",
+      "items": [
+        {
+          "slug": "basic-bridal",
+          "name": "Basic Bridal",
+          "chip": "Simple & elegant",
+          "tagline": "Perfect for a simple and elegant bridal look",
+          "includes": [
+            "Professional bridal makeup",
+            "Basic hairstyle",
+            "Saree draping"
+          ],
+          "note": "Contact lenses and lashes are not included."
+        },
+        {
+          "slug": "hd-bridal",
+          "name": "HD Bridal",
+          "chip": "Lasts 5–6 hrs",
+          "tagline": "A flawless high-definition finish designed to last 5 to 6 hours",
+          "includes": [
+            "HD long-lasting base",
+            "Transfer-resistant finish",
+            "Customised hairstyle",
+            "Pre-pleated saree draping",
+            "Premium lashes & lenses"
+          ],
+          "note": ""
+        },
+        {
+          "slug": "hd-pro-bridal",
+          "name": "HD Pro Bridal",
+          "chip": "Lasts 6+ hrs",
+          "tagline": "For brides who want a glamorous, camera-ready finish",
+          "includes": [
+            "Advanced HD flawless base",
+            "Water & sweat-resistant makeup",
+            "Advanced bridal hairstyle",
+            "Professional saree draping",
+            "Premium lashes & lenses"
+          ],
+          "note": ""
+        },
+        {
+          "slug": "luxury-bridal",
+          "name": "High-End Luxury Bridal",
+          "chip": "Long-wear finish",
+          "tagline": "Waterproof, long-wear glam with priority service on your day",
+          "includes": [
+            "Premium long-wear flawless finish",
+            "Signature bridal hairstyle",
+            "Waterproof & transfer-proof base",
+            "Expert saree draping",
+            "Premium lashes & lenses",
+            "Priority bridal service"
+          ],
+          "note": ""
+        },
+        {
+          "slug": "elite-airbrush-bridal",
+          "name": "Elite Airbrush Bridal",
+          "chip": "Lasts 8+ hrs",
+          "tagline": "Our most premium and luxurious bridal transformation",
+          "includes": [
+            "High-end airbrush finish, ultra-lightweight",
+            "Waterproof, sweat-proof & transfer-proof",
+            "Signature advanced bridal hairstyle",
+            "Complete skin prep & glow enhancement",
+            "Professional saree draping, premium lashes & lenses",
+            "Priority booking & dedicated bridal attention"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    "compare": {
+      "title": "Compare the bridal packages",
+      "text": "Every package includes makeup, hairstyling and saree draping. Here is what changes as you go up.",
+      "rows": [
+        {
+          "label": "Finish",
+          "values": [
+            "Professional bridal makeup",
+            "HD long-lasting base",
+            "Advanced HD flawless base",
+            "Premium long-wear flawless finish",
+            "High-end airbrush, ultra-lightweight"
+          ]
+        },
+        {
+          "label": "Lasts",
+          "values": [
+            "",
+            "5–6 hours",
+            "6+ hours",
+            "Long-wear",
+            "8+ hours"
+          ]
+        },
+        {
+          "label": "Protection",
+          "values": [
+            "",
+            "Transfer-resistant",
+            "Water & sweat-resistant",
+            "Waterproof & transfer-proof",
+            "Waterproof, sweat-proof & transfer-proof"
+          ]
+        },
+        {
+          "label": "Hairstyle",
+          "values": [
+            "Basic hairstyle",
+            "Customised hairstyle",
+            "Advanced bridal hairstyle",
+            "Signature bridal hairstyle",
+            "Signature advanced bridal hairstyle"
+          ]
+        },
+        {
+          "label": "Saree draping",
+          "values": [
+            "Saree draping",
+            "Pre-pleated saree draping",
+            "Professional saree draping",
+            "Expert saree draping",
+            "Professional saree draping"
+          ]
+        },
+        {
+          "label": "Lashes & lenses",
+          "values": [
+            "Not included",
+            "Premium",
+            "Premium",
+            "Premium",
+            "Premium"
+          ]
+        },
+        {
+          "label": "Skin prep",
+          "values": [
+            "",
+            "",
+            "",
+            "",
+            "Complete skin prep & glow enhancement"
+          ]
+        },
+        {
+          "label": "On your day",
+          "values": [
+            "",
+            "",
+            "",
+            "Priority bridal service",
+            "Priority booking & dedicated bridal attention"
+          ]
+        }
+      ]
+    },
+    "family": {
+      "eyebrow": "For the groom, sisters, friends & family",
+      "title": "Groom & bridesmaid packages"
+    },
+    "groom": {
+      "title": "The groom",
+      "kicker": "Two looks for him",
+      "intro": "Camera-ready grooming that looks natural beside the bride, from a light matte finish to a full HD base.",
+      "button": "Ask for groom prices",
+      "items": [
+        {
+          "slug": "classic-groom",
+          "name": "Classic Groom",
+          "tagline": "A clean, refined and camera-ready look for the groom",
+          "includes": [
+            "Lightweight skin-to-skin grooming makeup",
+            "Natural matte finish",
+            "Hairstyling",
+            "Beard setting, if required"
+          ]
+        },
+        {
+          "slug": "luxury-groom",
+          "name": "Luxury & Advanced Groom",
+          "tagline": "For the groom who wants a flawless, premium finish",
+          "includes": [
+            "HD flawless base",
+            "Long-lasting, sweat-resistant finish",
+            "Advanced hairstyling",
+            "Beard detailing & grooming",
+            "Skin prep for smooth texture"
+          ]
+        }
+      ]
+    },
+    "bridesmaids": {
+      "title": "The bridal crew",
+      "kicker": "Sisters · friends · family",
+      "intro": "Subtle non-HD looks or HD finishes for the people standing beside you on the day.",
+      "button": "Ask for bridesmaid prices",
+      "items": [
+        {
+          "slug": "basic-bridesmaid",
+          "name": "Basic Bridesmaid",
+          "tagline": "Ideal for a minimal, subtle look, and suitable for girls under 18",
+          "includes": [
+            "Professional non-HD makeup",
+            "Simple hairstyle",
+            "Light, elegant finish"
+          ]
+        },
+        {
+          "slug": "high-end-bridesmaid",
+          "name": "High-End Bridesmaid",
+          "tagline": "Perfect for close family and spotlight moments",
+          "includes": [
+            "HD makeup finish",
+            "Neat, customised hairstyle",
+            "Long-lasting look"
+          ]
+        }
+      ]
+    },
+    "more": {
+      "eyebrow": "8 services under one roof in Oulgaret",
+      "title": "Everything else for the big day"
+    },
+    "cta": {
+      "title": "Share your event details",
+      "text": "We will reply on WhatsApp with availability and prices for the packages you are considering.",
+      "image": "wix:9d55d"
+    }
+  },
+  "portfolio": {
+    "hero": {
+      "eyebrow": "Our own work · no stock photos",
+      "title": "Bridal portfolio",
+      "text": "Muhurtham, engagement and reception looks we created for brides from Pondicherry and across Tamil Nadu. Tap any photo to see it larger.",
+      "button": "Ask for a look like these"
+    },
+    "gallery": {
+      "photos": [
+        {
+          "image": "wix:02357"
+        },
+        {
+          "image": "wix:2c5f3"
+        },
+        {
+          "image": "wix:9d55d"
+        },
+        {
+          "image": "wix:1125e"
+        },
+        {
+          "image": "wix:ea56d"
+        },
+        {
+          "image": "wix:273b5"
+        },
+        {
+          "image": "wix:80cdb"
+        },
+        {
+          "image": "wix:a71b5"
+        },
+        {
+          "image": "wix:12e17"
+        },
+        {
+          "image": "wix:94e00"
+        },
+        {
+          "image": "wix:76f29"
+        },
+        {
+          "image": "wix:47b44"
+        },
+        {
+          "image": "wix:69581"
+        },
+        {
+          "image": "wix:9c52d"
+        },
+        {
+          "image": "wix:2e22e"
+        },
+        {
+          "image": "wix:095ff"
+        },
+        {
+          "image": "wix:705cc"
+        },
+        {
+          "image": "wix:30be5"
+        },
+        {
+          "image": "wix:56038"
+        },
+        {
+          "image": "wix:77393"
+        },
+        {
+          "image": "wix:eff31"
+        },
+        {
+          "image": "wix:86a83"
+        },
+        {
+          "image": "wix:bc54d"
+        },
+        {
+          "image": "wix:a2def"
+        },
+        {
+          "image": "wix:c906a"
+        },
+        {
+          "image": "wix:51cb3"
+        },
+        {
+          "image": "wix:152a4"
+        },
+        {
+          "image": "wix:62638"
+        },
+        {
+          "image": "wix:9a549"
+        },
+        {
+          "image": "wix:e9af9"
+        },
+        {
+          "image": "wix:b9017"
+        },
+        {
+          "image": "wix:04724"
+        },
+        {
+          "image": "wix:a056a"
+        },
+        {
+          "image": "wix:816d3"
+        },
+        {
+          "image": "wix:0fedf"
+        },
+        {
+          "image": "wix:abff8"
+        },
+        {
+          "image": "wix:9ed02"
+        },
+        {
+          "image": "wix:6b522"
+        },
+        {
+          "image": "wix:7e856"
+        },
+        {
+          "image": "wix:f02d3"
+        },
+        {
+          "image": "wix:b64c1"
+        },
+        {
+          "image": "wix:960ee"
+        },
+        {
+          "image": "wix:aff6a"
+        },
+        {
+          "image": "wix:c9741"
+        },
+        {
+          "image": "wix:32f74"
+        },
+        {
+          "image": "wix:973df"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Love a look? Let's plan yours",
+      "text": "Send us a screenshot of the look you like with your wedding date, and we will suggest the right package.",
+      "image": "wix:273b5"
+    }
+  },
+  "about": {
+    "founder": {
+      "eyebrow": "Meet the founder",
+      "name": "Aishwarya",
+      "role": "Founder & lead artist",
+      "bio": "Aishwarya started Menan Makeovers as a freelance artist with a single chair and a mirror in a small room at home. After training under mentors across Tamil Nadu, she built a studio and a team of women where a bride finds every service she needs under one roof.",
+      "image": "wix:68a04"
+    },
+    "team": {
+      "title": "Meet Menan’s team",
+      "text": "The women behind every Menan Makeovers look.",
+      "items": [
+        {
+          "name": "Vijayalakshmi",
+          "role": "Overall Senior Stylist",
+          "skills": [
+            "Expert Hair Artist",
+            "Advanced Bridal Draping Specialist",
+            "Nail Art Specialist",
+            "Luxury Jewellery Rental Manager"
+          ],
+          "image": "wix:97146"
+        },
+        {
+          "name": "Joshiba",
+          "role": "Senior Makeup Artist",
+          "skills": [
+            "Muhurtham Bridal Makeup Expert",
+            "Bridesmaid Beauty Specialist",
+            "Reception Glamour Artist"
+          ],
+          "image": "wix:c802e"
+        },
+        {
+          "name": "Swetha",
+          "role": "Social Media Strategist",
+          "skills": [
+            "Creative Content Designer",
+            "Post-Production Editor",
+            "Reels & Short-Form Video Specialist"
+          ],
+          "image": "wix:e60ea"
+        },
+        {
+          "name": "Ramya",
+          "role": "Bridesmaid Makeover Expert",
+          "skills": [
+            "Professional Hair Artist",
+            "Advanced Draping Specialist",
+            "Floral Hair Decoration Artist"
+          ],
+          "image": "wix:f5a14"
+        },
+        {
+          "name": "Gowri",
+          "role": "Professional Mehandi Artist",
+          "skills": [
+            "At-Home Beauty Service Specialist",
+            "Bridal Jewellery Rental Coordinator",
+            "Accounts & Operations Coordinator"
+          ],
+          "image": "wix:77fd0"
+        }
+      ]
+    },
+    "story": {
+      "eyebrow": "Our story · Pondicherry",
+      "title": "Every beautiful journey begins with a humble dream",
+      "quote": "Every bride who walks into Menan Makeovers should feel relaxed, confident and completely stress-free.",
+      "signature": "The Menan Makeovers team",
+      "paragraphs": [
+        "Menan Makeovers was born in the most personal space of all — a small room at home. With just a single chair, a mirror and a basic vanity setup, we stepped into the world of beauty with passion and determination, beginning our journey as a freelance makeup service.",
+        "Our love for the craft pushed us to constantly learn and evolve. We trained under various mentors across Tamil Nadu and completed numerous professional courses — both online and offline — refining our skills and understanding the art of makeup in its finest form.",
+        "The first year was all about relentless hard work, freelancing tirelessly and building our foundation client by client. With the unwavering support of our family, that small dream slowly transformed into something bigger — the birth of Menan Makeovers Studio.",
+        "Our vision was always clear: every bride who walks into Menan Makeovers should feel relaxed, confident and completely stress-free. We wanted to create a space where a bride could find every service she needs under one roof, allowing her to simply trust us and enjoy her special moments.",
+        "Professionalism, hygiene and certified services became the pillars of our studio. We carefully built a team of dedicated interns and artists, trained to uphold the highest standards of quality and professionalism.",
+        "Today, after 4+ years and 100+ beautiful brides, Menan Makeovers has grown into a trusted bridal studio in Pondicherry. What makes us special is our commitment to staying ahead of trends, constantly evolving our makeup and hair techniques, and maintaining premium quality in every detail.",
+        "At Menan Makeovers, we believe beauty is not just about makeup — it’s about creating an experience. And as a team, we continue to work passionately every day to keep raising our standards and make our brides’ most important moments truly unforgettable."
+      ]
+    },
+    "stats": {
+      "items": [
+        {
+          "value": "4+ years",
+          "label": "in bridal makeup, from freelance artist to studio"
+        },
+        {
+          "value": "100+ brides",
+          "label": "styled for muhurtham, engagement and reception"
+        },
+        {
+          "value": "One roof",
+          "label": "makeup, hair, saree, jewellery, flowers, mehandi and nails"
+        }
+      ]
+    },
+    "crew": {
+      "eyebrow": "A trained team of artists",
+      "title": "The team behind every look",
+      "text": "Every artist and intern in the studio is trained to the same standards of quality, hygiene and professionalism, so your bridal morning feels the same whoever is holding the brush.",
+      "photos": [
+        {
+          "image": "wix:ec90d"
+        },
+        {
+          "image": "wix:56038"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Oulgaret, Puducherry · by appointment",
+      "title": "Check your date with us",
+      "text": "WhatsApp is the quickest way to reach us. You can also call or send the enquiry form with your date and functions."
+    },
+    "cards": {
+      "whatsappTitle": "WhatsApp",
+      "whatsappText": "send your date and functions",
+      "callTitle": "Call the studio",
+      "visitTitle": "Visit the studio"
+    },
+    "form": {
+      "title": "Send an enquiry",
+      "text": "Tell us your date, the occasion and anything you have in mind for your look."
+    }
+  },
+  "booking": {
+    "hero": {
+      "eyebrow": "Bridal bookings · Pondicherry",
+      "title": "Book your wedding date",
+      "text": "Bridal bookings are confirmed personally, so we can plan the timing of every function with you. Start on WhatsApp or with the enquiry form.",
+      "primaryButton": "Book on WhatsApp",
+      "secondaryButton": "Use the enquiry form"
+    },
+    "steps": {
+      "title": "How booking works",
+      "items": [
+        {
+          "title": "Send your date",
+          "text": "Message us on WhatsApp or fill in the enquiry form with your wedding date and functions."
+        },
+        {
+          "title": "Choose your look",
+          "text": "Pick a package for each function. Book a trial makeup if you would like to see it first."
+        },
+        {
+          "title": "Block your date",
+          "text": "Confirm with an advance, and we will plan the timings for every function with you."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "cta": {
+      "eyebrow": "Oulgaret, Puducherry · by appointment",
+      "title": "Check your muhurtham date before it fills up",
+      "text": "Send your wedding date and functions on WhatsApp and we will reply with availability and package prices.",
+      "whatsappButton": "WhatsApp us",
+      "image": "wix:76f29"
+    },
+    "about": {
+      "text": "Bridal makeup, hair, saree draping, mehandi and rental jewellery in Pondicherry."
+    },
+    "columns": {
+      "visitTitle": "Visit",
+      "contactTitle": "Contact",
+      "exploreTitle": "Explore"
+    }
+  }
+}

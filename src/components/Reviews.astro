@@ -1,11 +1,13 @@
 ---
-import { content, site } from "../lib/site";
+import { content, page, site } from "../lib/site";
+
+const { ratingText } = page("home").reviews;
 ---
 <div class="reviews-carousel reveal" data-carousel>
   <div class="reviews-bar">
     <a class="reviews-rating" href={site.reviewsUrl} target="_blank" rel="noopener">
       <span class="reviews-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-      <span><strong>{site.googleRating}</strong> on Google from over 100 reviews</span>
+      <span><strong>{site.googleRating}</strong> {ratingText}</span>
     </a>
     <div class="reviews-nav">
       <button class="reviews-btn" type="button" data-step="-1" aria-label="Previous reviews" aria-controls="reviews-track">
@@ -17,14 +19,16 @@ import { content, site } from "../lib/site";
     </div>
   </div>
   <div class="reviews" id="reviews-track" role="region" aria-label="Reviews from our brides" tabindex="0">
-    {content.reviews.map((r) => (
+    {content.reviews.map((r: any) => (
       <article class="review">
         <div class="mark" aria-hidden="true">&ldquo;</div>
         <blockquote><p class="pull">{r.pull}</p></blockquote>
-        <details>
-          <summary>Read the full review</summary>
-          <p>{r.full}</p>
-        </details>
+        {r.full && (
+          <details>
+            <summary>Read the full review</summary>
+            <p>{r.full}</p>
+          </details>
+        )}
         <footer><cite>{r.name}</cite><span>{r.occasion}</span></footer>
       </article>
     ))}

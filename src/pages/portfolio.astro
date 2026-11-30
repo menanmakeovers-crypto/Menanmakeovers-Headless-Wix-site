@@ -3,20 +3,23 @@ import SiteLayout from "../layouts/SiteLayout.astro";
 import Icon from "../components/Icon.astro";
 import Gallery from "../components/Gallery.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { content, whatsappUrl } from "../lib/site";
+import { content, page, whatsappUrl } from "../lib/site";
+
+const p = page("portfolio");
 ---
 <SiteLayout
   title="Bridal Makeup Portfolio | Real Brides in Pondicherry | Menan Makeovers"
   description="Real bridal makeup, hairstyles and saree draping by Menan Makeovers for brides in Pondicherry and Tamil Nadu: muhurtham, engagement and reception looks."
   ogImage="2c5f3"
+  seoKey="portfolio"
 >
   <section class="page-hero">
     <div class="wrap">
-      <span class="eyebrow">Our own work · no stock photos</span>
-      <h1>Bridal portfolio</h1>
-      <p class="lede">Muhurtham, engagement and reception looks we created for brides from Pondicherry and across Tamil Nadu. Tap any photo to see it larger.</p>
+      <span class="eyebrow">{p.hero.eyebrow}</span>
+      <h1>{p.hero.title}</h1>
+      <p class="lede">{p.hero.text}</p>
       <div class="page-hero-actions">
-        <a class="btn btn-primary" href={whatsappUrl("Hi Menan Makeovers, I saw your portfolio and would like a similar look for my wedding on ")} target="_blank" rel="noopener"><Icon name="whatsapp" />Ask for a look like these</a>
+        <a class="btn btn-primary" href={whatsappUrl("Hi Menan Makeovers, I saw your portfolio and would like a similar look for my wedding on ")} target="_blank" rel="noopener"><Icon name="whatsapp" />{p.hero.button}</a>
       </div>
     </div>
   </section>
@@ -27,5 +30,5 @@ import { content, whatsappUrl } from "../lib/site";
     </div>
   </section>
 
-  <CtaBand title="Love a look? Let's plan yours" text="Send us a screenshot of the look you like with your wedding date, and we will suggest the right package." photo="273b5" focus="50% 30%" />
+  <CtaBand title={p.cta.title} text={p.cta.text} photo={p.cta.image} focus="50% 30%" />
 </SiteLayout>

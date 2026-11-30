@@ -1,0 +1,77 @@
+---
+// One article: category, title, author, date and reading time, cover, the article, tags, then
+// up to three more to read (same category first).
+import SiteLayout from "../../layouts/SiteLayout.astro";
+import BlogCard from "../../components/BlogCard.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { blogData, formatDate } from "../../lib/blog";
+import { loadCms } from "../../lib/cms";
+import { absoluteUrl, imageUrl, seoDefaults, site } from "../../lib/site";
+
+// Only used by the static client-preview build; the live site renders articles on request.
+export async function getStaticPaths() {
+  await loadCms();
+  return blogData().posts.map((post) => ({ params: { slug: post.slug } }));
+}
+
+const { posts } = blogData();
+const post = posts.find((p) => p.slug === Astro.params.slug);
+if (!post) return Astro.rewrite("/404");
+
+const related = [
+  ...posts.filter((p) => p.slug !== post.slug && post.categorySlug && p.categorySlug === post.categorySlug),
+  ...posts.filter((p) => p.slug !== post.slug && (!post.categorySlug || p.categorySlug !== post.categorySlug)),
+].slice(0, 3);
+
+const suffix = seoDefaults().titleSuffix ?? " | Menan Makeovers";
+const title = post.seoTitle || `${post.title}${suffix}`;
+const description = post.seoDescription || post.excerpt;
+const url = post.canonicalUrl || absoluteUrl(`/blog/${post.slug}`);
+const article = {
+  "@type": "BlogPosting",
+  "@id": `${absoluteUrl(`/blog/${post.slug}`)}#article`,
+  headline: post.title,
+  description,
+  datePublished: post.publishedAt,
+  dateModified: post.updatedAt,
+  author: { "@type": "Person", name: post.authorName },
+  publisher: { "@id": `${site.url}/#business` },
+  mainEntityOfPage: url,
+  ...(post.ogImage ? { image: imageUrl(post.ogImage, 1200, 630) } : {}),
+  ...(post.tags.length ? { keywords: post.tags.join(", ") } : {}),
+};
+---
+<SiteLayout title={title} description={description} ogImage={post.ogImage ?? undefined} ogType="article" canonicalUrl={url} noindex={post.noindex} schema={[article]}>
+  <article class="post">
+    <header class="page-hero post-hero">
+      <div class="wrap post-wrap">
+        <a class="link-arrow post-back" href="/blog"><span aria-hidden="true">&larr;</span> All articles</a>
+        {post.categoryName && <a class="eyebrow" href={`/blog/category/${post.categorySlug}`}>{post.categoryName}</a>}
+        <h1>{post.title}</h1>
+        <p class="post-meta">By {post.authorName} · <time datetime={post.publishedAt}>{formatDate(post.publishedAt)}</time> · {post.readingMinutes} min read</p>
+      </div>
+    </header>
+    <div class="wrap post-wrap">
+      {post.cover && (
+        <figure class="post-cover">
+          <img src={post.cover.src} width={post.cover.width} height={post.cover.height} alt={post.cover.alt} decoding="async" fetchpriority="high" />
+        </figure>
+      )}
+      <div class="post-body" set:html={post.contentHtml} />
+      {post.tags.length > 0 && (
+        <ul class="post-tags" aria-label="Tags">{post.tags.map((t) => <li>{t}</li>)}</ul>
+      )}
+    </div>
+  </article>
+
+  {related.length > 0 && (
+    <section class="section section-paper" aria-labelledby="related-title">
+      <div class="wrap">
+        <div class="section-head reveal"><h2 id="related-title">Keep reading</h2></div>
+        <div class="post-grid">{related.map((p) => <BlogCard post={p} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand />
+</SiteLayout>

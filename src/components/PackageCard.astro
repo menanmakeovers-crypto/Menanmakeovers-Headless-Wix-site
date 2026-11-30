@@ -4,7 +4,7 @@
 // WhatsApp price request at the foot.
 import Icon from "./Icon.astro";
 import LineArt from "./LineArt.astro";
-import { askPriceUrl } from "../lib/site";
+import { askPriceUrl, page } from "../lib/site";
 
 interface Pkg {
   slug: string;
@@ -21,6 +21,7 @@ interface Props {
 }
 
 const { pkg, linkTo } = Astro.props;
+const { priceButton } = page("packages").bridal;
 ---
 <article class="pkg reveal" id={linkTo ? undefined : pkg.slug}>
   <span class="pkg-arch" aria-hidden="true"></span>
@@ -29,8 +30,8 @@ const { pkg, linkTo } = Astro.props;
   <LineArt name="sparkle" class="pkg-star pkg-star-c" />
   <h3 class="pkg-title">{linkTo ? <a href={linkTo}>{pkg.name}</a> : pkg.name}</h3>
   <p class="pkg-sub">{pkg.chip ? pkg.chip.replace("hrs", "hours") : "Makeup · hair · saree draping"}</p>
-  <p class="pkg-body">{pkg.tagline}.</p>
+  {pkg.tagline && <p class="pkg-body">{pkg.tagline.replace(/\.\s*$/, "")}.</p>}
   <ul class="pkg-points" aria-label={`${pkg.name} includes`}>{pkg.includes.map((item) => <li>{item}</li>)}</ul>
   {pkg.note && <p class="pkg-note">{pkg.note}</p>}
-  <a class="btn btn-gold" href={askPriceUrl(pkg.name)} target="_blank" rel="noopener"><Icon name="whatsapp" />Ask for the price</a>
+  <a class="btn btn-gold" href={askPriceUrl(pkg.name)} target="_blank" rel="noopener"><Icon name="whatsapp" />{priceButton}</a>
 </article>
